@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.clinistryhealth.com/#organization",
+      "name": "Clinistry Health",
+      "legalName": "Clinistry, LLC",
+      "url": "https://www.clinistryhealth.com/",
+      "logo": "https://www.clinistryhealth.com/approved/assets/clinistry-linkedin-logo-400x400.png",
+      "email": "hello@clinistryhealth.com",
+      "telephone": "+1-910-983-2572",
+      "founder": {
+        "@type": "Person",
+        "name": "Reza Rezai, MD",
+        "jobTitle": "Founder & CEO",
+        "url": "https://github.com/rmrezai"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Wilmington",
+        "addressRegion": "NC",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.clinistryhealth.com/",
+        "https://sleep.clinistryhealth.com/",
+        "https://www.linkedin.com/company/clinistry-health",
+        "https://github.com/rmrezai",
+        "https://github.com/rmrezai/clinistry-health-open-specs",
+        "https://rmrezai.github.io/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.clinistryhealth.com/#software",
+      "name": "Clinistry Health",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, iOS, Android, Chrome, Microsoft Edge, Firefox",
+      "url": "https://www.clinistryhealth.com/",
+      "publisher": {
+        "@id": "https://www.clinistryhealth.com/#organization"
+      },
+      "description": "Physician-designed Zero-PHI clinical decision support, Aura Voice MD 24/7 AI medical receptionist, 200+ deterministic ScoreIQ calculators, 1,114+ organ-clearance drug monographs, 13,625+ board QBank vignettes, and 16-payer CDI & prior-authorization platform.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "$0 core tier for verified 10-digit U.S. NPI clinicians; self-serve Care OS and CME passes.",
+        "url": "https://www.clinistryhealth.com/pricing"
+      },
+      "featureList": [
+        "https://www.clinistryhealth.com/ai-receptionist",
+        "https://www.clinistryhealth.com/sleep-medicine",
+        "https://www.clinistryhealth.com/open-consult",
+        "https://www.clinistryhealth.com/calculators",
+        "https://www.clinistryhealth.com/medications",
+        "https://www.clinistryhealth.com/qbank",
+        "https://www.clinistryhealth.com/cme",
+        "https://www.clinistryhealth.com/residents",
+        "https://www.clinistryhealth.com/prior-auth",
+        "https://www.clinistryhealth.com/peer-to-peer",
+        "https://www.clinistryhealth.com/cdi",
+        "https://www.clinistryhealth.com/guidelines"
+      ]
+    }
+  ]
+}
