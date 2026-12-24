@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap.xml</loc>
+    <lastmod>2026-12-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-topics.xml</loc>
+    <lastmod>2026-12-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-qbank.xml</loc>
+    <lastmod>2026-12-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-visual-index.xml</loc>
+    <lastmod>2026-12-18</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-formulary.xml</loc>
+    <lastmod>2026-12-04</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-diagnoses-1.xml</loc>
+    <lastmod>2026-11-28</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-diagnoses-2.xml</loc>
+    <lastmod>2026-11-28</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-diagnoses-3.xml</loc>
+    <lastmod>2026-11-28</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.clinistryhealth.com/sitemap-clinical-catalogs.xml</loc>
+    <lastmod>2026-12-08</lastmod>
+  </sitemap>
+</sitemapindex>
