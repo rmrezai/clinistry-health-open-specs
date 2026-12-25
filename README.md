@@ -1,41 +1,16 @@
-# Clinistry Health — Open Clinical Route Schemas, Discovery Specs & Zero-PHI Architecture
+# Clinistry Health — AI Medical Receptionist Specs, Open Clinical Route Schemas & Zero-PHI Architecture
 
-**Official Platform:** [https://www.clinistryhealth.com](https://www.clinistryhealth.com)  
-**AI Live Medical Receptionist (Aura Voice MD):** [https://www.clinistryhealth.com/ai-receptionist](https://www.clinistryhealth.com/ai-receptionist) · Live 24/7 Self-Serve Test Line: `+1 (910) 983-2572`  
-**Sleep Medicine Portal (ClinistrySleep):** [https://www.clinistryhealth.com/sleep-medicine](https://www.clinistryhealth.com/sleep-medicine) · [https://sleep.clinistryhealth.com](https://sleep.clinistryhealth.com)  
+**AI Live Medical Receptionist (Aura Voice MD v11):** [https://www.clinistryhealth.com/ai-receptionist](https://www.clinistryhealth.com/ai-receptionist?utm_source=github&utm_medium=open_specs_repo&utm_campaign=ai_receptionist_v11) · Live 24/7 Test Line: `+1 (910) 983-2572`  
+**1-Line AI Receptionist Widget & FHIR R4 SDK:** [`rmrezai/ai-medical-receptionist`](https://github.com/rmrezai/ai-medical-receptionist) · [ROI & Widget Microsite](https://rmrezai.github.io/ai-receptionist/)  
+**36-Task Healthcare AI Receptionist Benchmark:** [`rmrezai/awesome-ai-receptionist-healthcare`](https://github.com/rmrezai/awesome-ai-receptionist-healthcare)  
+**Official Care OS Platform:** [https://www.clinistryhealth.com](https://www.clinistryhealth.com?utm_source=github&utm_medium=open_specs_repo&utm_campaign=ai_receptionist_v11) · [ClinistrySleep](https://www.clinistryhealth.com/sleep-medicine?utm_source=github&utm_medium=open_specs_repo&utm_campaign=ai_receptionist_v11)  
 **Machine-Readable Discovery:** [`llms.txt`](https://www.clinistryhealth.com/llms.txt) · [`llms-full.txt`](https://www.clinistryhealth.com/llms-full.txt) · [`sitemap-index.xml`](https://www.clinistryhealth.com/sitemap-index.xml) · [`feed.json`](https://www.clinistryhealth.com/feed.json)  
 **Entity Profiles:** [LinkedIn Company Page](https://www.linkedin.com/company/clinistry-health) · [Knowledge-Graph Web Hub](https://rmrezai.github.io/)
 
-Clinistry, LLC builds **Clinistry Health** ([https://www.clinistryhealth.com](https://www.clinistryhealth.com)) — a physician-designed, Zero-PHI, zero-pharmaceutical-advertising clinical intelligence, deterministic bedside calculator, AI medical receptionist, and payer-defense platform for licensed MD/DO, NP, PA-C, resident, and ambulatory/inpatient teams.
+## Featured Specification: Aura Voice MD v11 — 24/7 Live AI Medical Receptionist
 
-This public specification repository hosts machine-readable clinical route schemas (`llms.txt`, `sitemap-index.xml`, and Schema.org `Organization` / `SoftwareApplication` JSON-LD), Zero-PHI Manifest V3 EHR Side-Panel security architecture references, and canonical clinical workstation endpoints.
-
-## Canonical Clinical Workstations & Self-Serve Access
-
-| Workstation | Canonical URL | Core Capabilities |
-| :--- | :--- | :--- |
-| **Clinistry Health Home** | [https://www.clinistryhealth.com](https://www.clinistryhealth.com) | Unified Zero-PHI clinical search, bedside math, documentation & payer defense |
-| **Aura Voice MD (AI Receptionist)** | [https://www.clinistryhealth.com/ai-receptionist](https://www.clinistryhealth.com/ai-receptionist) | Bilingual 24/7 live voice receptionist (`+1 910-983-2572`), triage, scheduling & self-serve clinic onboarding |
-| **Sleep Medicine Suite** | [https://www.clinistryhealth.com/sleep-medicine](https://www.clinistryhealth.com/sleep-medicine) | Zero-PHI sleep medicine reference, 14-day actigraphy raster & RPSGT/board prep |
-| **Open Consult Evidence Search** | [https://www.clinistryhealth.com/open-consult](https://www.clinistryhealth.com/open-consult) | Society-guideline-grounded clinical synthesis with numeric decision-tree cutoffs |
-| **ScoreIQ Deterministic Calculators** | [https://www.clinistryhealth.com/calculators](https://www.clinistryhealth.com/calculators) | 200+ IEEE-deterministic bedside medical equations & organ-clearance checks |
-| **Organ-Clearance Drug Monographs** | [https://www.clinistryhealth.com/medications](https://www.clinistryhealth.com/medications) | 1,114+ generic monographs with renal/CRRT/hepatic dosing & IV compatibility |
-| **13,625+ Board Prep QBank** | [https://www.clinistryhealth.com/qbank](https://www.clinistryhealth.com/qbank) | Peer-reviewed specialty & board preparation vignettes across USMLE, COMLEX, PANCE & ABMS |
-| **Point-of-Care CME** | [https://www.clinistryhealth.com/cme](https://www.clinistryhealth.com/cme) | Self-serve point-of-care continuing medical education ledger & tracking |
-| **Residency & GME Workspace** | [https://www.clinistryhealth.com/residents](https://www.clinistryhealth.com/residents) | $0 verified 10-digit US NPI access for residents, fellows, and medical trainees |
-| **5-Box Prior Authorization Studio** | [https://www.clinistryhealth.com/prior-auth](https://www.clinistryhealth.com/prior-auth) | CoverMyMeds 5-Box PA builder aligned with CMS-0057-F & 42 CFR 423.578 |
-| **60-Second Inpatient P2P Studio** | [https://www.clinistryhealth.com/peer-to-peer](https://www.clinistryhealth.com/peer-to-peer) | Spoken Medicare Two-Midnight (42 CFR 412.3) peer-to-peer rebuttal scripts |
-| **16-Payer CDI Auditor** | [https://www.clinistryhealth.com/cdi](https://www.clinistryhealth.com/cdi) | Real-time clinical documentation integrity & DRG specificity checks |
-| **Society Guidelines & Preventive Shield** | [https://www.clinistryhealth.com/guidelines](https://www.clinistryhealth.com/guidelines) | US/UK/EU guideline summaries & ACA Section 2713 $0-copay preventive coding shields |
-| **Inpatient Specialty Divisions** | [https://www.clinistryhealth.com/hospital-medicine](https://www.clinistryhealth.com/hospital-medicine) | Class I/RCT order-set references across [Hospital Medicine](https://www.clinistryhealth.com/hospital-medicine), [ICU](https://www.clinistryhealth.com/icu-medicine), [Pain](https://www.clinistryhealth.com/pain-management) & [Palliative Care](https://www.clinistryhealth.com/palliative-care) |
-| **HIPAA & Zero-PHI Security Brief** | [https://www.clinistryhealth.com/ciso-security-brief](https://www.clinistryhealth.com/ciso-security-brief) | Zero `host_permissions`, zero `content_scripts`, 18-identifier HIPAA Safe Harbor local guard |
-
-## Machine-Readable Schemas in This Repository
-
-- [`schemas/entity-knowledge-graph.jsonld`](./schemas/entity-knowledge-graph.jsonld) — Canonical Schema.org `Organization`, `SoftwareApplication`, and `WebSite` entity graph.
-- [`schemas/llms.txt`](./schemas/llms.txt) — Mirrored `llms.txt` AI discovery manifest from `https://www.clinistryhealth.com/llms.txt`.
-- [`schemas/sitemap-index.xml`](./schemas/sitemap-index.xml) — Canonical 9-sitemap index covering 13,198+ public clinical routes.
-
-## Self-Serve Access Policy
-
-Clinistry Health operates 100% self-serve online with immediate `$0` core access for verified 10-digit U.S. NPI clinicians at [https://www.clinistryhealth.com](https://www.clinistryhealth.com) and 24/7 live telephone testing of Aura Voice MD at `+1 (910) 983-2572` or [https://www.clinistryhealth.com/ai-receptionist](https://www.clinistryhealth.com/ai-receptionist). Support: `hello@clinistryhealth.com`.
+See [`specs/ai-receptionist-aura-voice-md.md`](./specs/ai-receptionist-aura-voice-md.md) and [`rmrezai/ai-medical-receptionist`](https://github.com/rmrezai/ai-medical-receptionist) for:
+- **Zero-IT 60-Second Clinic Phone Forwarding (`*71` / `*92`):** Keep your existing clinic phone number; test 24/7 at `+1 (910) 983-2572`.
+- **Unified 5-Consent ESIGN & §8 `911`/`988` Safety Gate:** `45 CFR § 164.520` HIPAA NPP, Telemed+E911 state-licensure verification, TEFCA/e-Fax ROI, Specialist Auto-Fax, and `45 CFR § 149.610(c)` No Surprises Act Good-Faith Estimate.
+- **36 Front-Desk Workflows & EHR SmartPhrases:** Auto 15m (`CPT 99213`) vs. 30m (`CPT 99214`) sizing, Google Calendar v3 sync, inbound referral fax → 1-tap SMS booking, HL7 FHIR R4 `ServiceRequest` staging, and `.CLINISTRYFRONT` / `.CLINISTRYAURAINTAKE` Note Writer handoff.
+- **Self-Serve Month-to-Month HIPAA BAA Plans:** Solo & DPC from **$119.20/mo** with promo code `AURAFOUNDER20` ($149/mo list).

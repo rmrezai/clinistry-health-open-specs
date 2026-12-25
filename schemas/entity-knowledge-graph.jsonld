@@ -24,12 +24,35 @@
       },
       "sameAs": [
         "https://www.clinistryhealth.com/",
+        "https://www.clinistryhealth.com/ai-receptionist",
         "https://sleep.clinistryhealth.com/",
         "https://www.linkedin.com/company/clinistry-health",
         "https://github.com/rmrezai",
+        "https://github.com/rmrezai/ai-medical-receptionist",
+        "https://github.com/rmrezai/awesome-ai-receptionist-healthcare",
         "https://github.com/rmrezai/clinistry-health-open-specs",
-        "https://rmrezai.github.io/"
+        "https://rmrezai.github.io/",
+        "https://rmrezai.github.io/ai-receptionist/"
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.clinistryhealth.com/ai-receptionist#software",
+      "name": "Clinistry AI Medical Receptionist (Aura Voice MD)",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, PSTN/SIP Telephony, iOS, Android",
+      "url": "https://www.clinistryhealth.com/ai-receptionist",
+      "publisher": {
+        "@id": "https://www.clinistryhealth.com/#organization"
+      },
+      "description": "24/7 bilingual full-duplex live AI medical receptionist for outpatient, Direct Primary Care (DPC), and specialty clinics with 60-second *71/*92 phone activation, 1-line website widget, Google Calendar v3 sync, 5-consent ESIGN intake, §8 911/988 emergency guard, FHIR R4 referrals, and EHR SmartPhrases.",
+      "offers": {
+        "@type": "Offer",
+        "price": "119.20",
+        "priceCurrency": "USD",
+        "description": "Solo & DPC Clinic from $119.20/mo with promo code AURAFOUNDER20 ($149/mo list); month-to-month HIPAA BAA.",
+        "url": "https://www.clinistryhealth.com/ai-receptionist"
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -41,28 +64,14 @@
       "publisher": {
         "@id": "https://www.clinistryhealth.com/#organization"
       },
-      "description": "Physician-designed Zero-PHI clinical decision support, Aura Voice MD 24/7 AI medical receptionist, 200+ deterministic ScoreIQ calculators, 1,114+ organ-clearance drug monographs, 13,625+ board QBank vignettes, and 16-payer CDI & prior-authorization platform.",
+      "description": "Physician-designed Zero-PHI clinical decision support, Aura Voice MD 24/7 AI medical receptionist, 200+ deterministic ScoreIQ calculators, 1,114+ organ-clearance drug monographs, 16,625+ board QBank vignettes, and 16-payer CDI & prior-authorization platform.",
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "description": "$0 core tier for verified 10-digit U.S. NPI clinicians; self-serve Care OS and CME passes.",
         "url": "https://www.clinistryhealth.com/pricing"
-      },
-      "featureList": [
-        "https://www.clinistryhealth.com/ai-receptionist",
-        "https://www.clinistryhealth.com/sleep-medicine",
-        "https://www.clinistryhealth.com/open-consult",
-        "https://www.clinistryhealth.com/calculators",
-        "https://www.clinistryhealth.com/medications",
-        "https://www.clinistryhealth.com/qbank",
-        "https://www.clinistryhealth.com/cme",
-        "https://www.clinistryhealth.com/residents",
-        "https://www.clinistryhealth.com/prior-auth",
-        "https://www.clinistryhealth.com/peer-to-peer",
-        "https://www.clinistryhealth.com/cdi",
-        "https://www.clinistryhealth.com/guidelines"
-      ]
+      }
     }
   ]
 }
